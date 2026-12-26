@@ -1,17 +1,22 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/gmes-org/.github/main/profile/banner.png" alt="GMES: An open verification standard for AI agent memory." width="100%">
+  <a href="https://gmes.dev">
+    <img src="https://raw.githubusercontent.com/gmes-org/.github/main/profile/banner.png" alt="GMES: An open verification standard for AI agent memory." width="100%">
+  </a>
 </p>
 
 <p align="center">
+  <a href="https://gmes.dev">Website</a> ·
+  <a href="https://gmes.dev/draft/">Draft v1.0</a> ·
+  <a href="https://github.com/gmes-org/gmes">Spec &amp; Runner</a> ·
+  <a href="https://gmes.dev/llms.txt">llms.txt</a> ·
   <a href="https://tacticoai.com/en/news/joint-research-pilot-agent-memory-evaluation">Joint Research Pilot</a> ·
   <a href="https://github.com/aetna000/recall-relay">Recall Relay</a> ·
-  <a href="https://github.com/tacticodotsi/recall-relay-ledge35-pilot">Pilot Audit Package</a> ·
   <a href="mailto:contact@gmes.dev">Contact</a>
 </p>
 
 ---
 
-The **General Memory Evaluation Standard (GMES)** (`gmes.dev`) is a proposed open, architecture-agnostic black-box verification protocol and minimal reference runner for comparing AI agent memory systems. It defines uniform evaluation contracts, strict resource ceilings, full lifecycle cost accounting, and sealed blind multi-lab grading without privileging any single memory architecture.
+The **General Memory Evaluation Standard (GMES)** ([gmes.dev](https://gmes.dev)) is a proposed open, architecture-agnostic black-box verification protocol and minimal reference runner ([`gmes-org/gmes`](https://github.com/gmes-org/gmes), Apache-2.0) for comparing AI agent memory systems. It defines uniform evaluation contracts, strict resource ceilings, full lifecycle cost accounting, and sealed blind multi-lab grading without privileging any single memory architecture.
 
 ### Evaluation Tracks
 
@@ -29,8 +34,8 @@ The **General Memory Evaluation Standard (GMES)** (`gmes.dev`) is a proposed ope
 - **Confirmatory Holdouts & Abstention Accounting:** Confirmatory comparisons require `N >= 200` unseen holdout cases after multi-lab prior-exposure union exclusion, explicit `_abs` abstention cases, and complete 10-bucket Intent-to-Treat (ITT) dispositions with zero silent drops.
 - **Sealed Blind Cross-Grading & Exact Statistics:** Independent labs publish SHA-256 verdict pre-commitments prior to unsealing per-item permutations, with paired reporting via exact two-sided McNemar `p`-values and Holm-adjusted equivalence tiers.
 
-### Incubation Status & Open Co-Design
+### Open Co-Design Status
 
-The GMES `v1.0` specification draft, reference runner, and `gmes.dev` website are currently in private co-design review prior to public release. Practical lessons from the December 2026 [joint memory research pilot](https://tacticoai.com/en/news/joint-research-pilot-agent-memory-evaluation) between Tactico, AtMem, and Cognitum inform this proposal; participation in the pilot does not imply endorsement, co-signatory status, or formal ratification by any participating lab prior to explicit multi-lab sign-off.
+The GMES `v1.0` working draft specification and pure-stdlib reference runner are publicly available in [`gmes-org/gmes`](https://github.com/gmes-org/gmes) and documented at [gmes.dev](https://gmes.dev) for open multi-lab review. Practical lessons from the December 2026 [joint memory research pilot](https://tacticoai.com/en/news/joint-research-pilot-agent-memory-evaluation) between Tactico, AtMem, and Cognitum inform this proposal; participation in the pilot does not imply endorsement, co-signatory status, or formal ratification by any participating lab prior to explicit multi-lab sign-off.
 
-Independent memory research labs, benchmark maintainers, and academic groups interested in co-designing the specification or contributing open adapters are invited to reach out at [contact@gmes.dev](mailto:contact@gmes.dev).
+Independent memory research labs, benchmark maintainers, and academic groups interested in co-designing the specification or contributing open adapters are invited to open an issue in [`gmes-org/gmes`](https://github.com/gmes-org/gmes) or reach out at [contact@gmes.dev](mailto:contact@gmes.dev).
